@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #eef2ff; color: #172554; min-height: 100vh; display: flex; flex-direction: column; }
+header, footer { background: #312e81; color: white; text-align: center; padding: 16px; }
+main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 24px; }
+.panel { background: white; width: 100%; max-width: 460px; padding: 28px; border-radius: 16px; box-shadow: 0 6px 24px #0001; }
+form { display: flex; flex-direction: column; gap: 10px; }
+input:not([type=radio]), select { width: 100%; padding: 11px; border: 1px solid #a5b4fc; border-radius: 6px; font: inherit; }
+fieldset { border: 1px solid #a5b4fc; border-radius: 6px; }
+fieldset label { margin-right: 16px; }
+button { background: #4338ca; color: white; padding: 12px; border: 0; border-radius: 8px; cursor: pointer; font: inherit; }
+button:hover { background: #312e81; }
+.error { color: #b91c1c; } .success { color: #15803d; }
+@media (max-width: 599px) { main { padding: 12px; } .panel { padding: 18px; } header h1 { font-size: 24px; } }

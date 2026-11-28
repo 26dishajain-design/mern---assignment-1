@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>College Tech Fest</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>College Tech Fest</h1><p>Learn, compete and innovate</p></header>
+<main><section class="panel"><h2>Event Registration</h2>
+<form id="registration" novalidate>
+<label for="name">Full Name</label><input id="name" name="name" required>
+<label for="email">Email</label><input id="email" name="email" type="email" required>
+<label for="mobile">Mobile Number</label><input id="mobile" name="mobile" type="tel" pattern="[0-9]{10}" required>
+<label for="event">Select Event</label><select id="event" name="event" required><option value="">Choose an event</option><option>Coding Competition</option><option>Web Design</option><option>Technical Quiz</option></select>
+<fieldset><legend>Year</legend><label><input type="radio" name="year" value="1st" required> 1st</label><label><input type="radio" name="year" value="2nd"> 2nd</label></fieldset>
+<button type="submit">Register</button></form><p id="message" role="status" aria-live="polite"></p></section></main>
+<footer>Copyright &copy; 2026 College Tech Fest</footer><script src="script.js"></script></body></html>
